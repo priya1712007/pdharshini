@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowCare Skin & Laser Hospital | Professional Dermatology</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Glow<span>Care</span></div>
+        <ul class="nav-links">
+            <li><a onclick="showPage('home')">Home</a></li>
+            <li><a onclick="showPage('about')">About Us</a></li>
+            <li><a onclick="showPage('services')">Services</a></li>
+            <li><a onclick="showPage('gallery')">Gallery</a></li>
+            <li><a onclick="showPage('contact')">Contact</a></li>
+            <li><a onclick="showPage('appointment')" class="btn-book">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <div id="home" class="page active">
+        <section class="hero">
+            <h1>Healthy Skin, <br><span>Confident You</span></h1>
+            <p>Welcome to GlowCare Skin & Laser Hospital. We provide world-class dermatological treatments with state-of-the-art technology.</p>
+            <div class="hero-actions">
+                <button onclick="showPage('appointment')" class="btn-submit" style="width: auto;">Book Appointment</button>
+                <div class="emergency-text">📞 Emergency: +1 (800) GLOW-SKIN</div>
+            </div>
+        </section>
+
+        <h2 class="section-heading">Why Choose Us?</h2>
+        <div class="grid">
+            <div class="card"><h3>Expert Doctors</h3><p>Board-certified dermatologists with 15+ years of experience.</p></div>
+            <div class="card"><h3>Advanced Laser</h3><p>Latest FDA-approved machines for safe and effective results.</p></div>
+            <div class="card"><h3>Personalized Care</h3><p>Treatment plans tailored specifically to your skin type.</p></div>
+        </div>
+    </div>
+
+    <div id="about" class="page">
+        <h1 class="logo">About <span>GlowCare</span></h1>
+        <p class="intro-text">Established in 2010, GlowCare has served over 50,000 patients with a mission to provide ethical and effective skin care solutions.</p>
+        <div class="grid">
+            <div class="card"><h3>Our Mission</h3><p>To deliver healthy skin and boost confidence through science-backed treatments.</p></div>
+            <div class="card"><h3>Our Vision</h3><p>To be the global leader in aesthetic and medical dermatology.</p></div>
+        </div>
+        <h3 class="tech-heading">Technology We Use</h3>
+        <ul class="tech-list">
+            <li>Fractional CO2 Laser</li>
+            <li>Q-Switched Nd:YAG</li>
+            <li>HydraFacial MD Systems</li>
+        </ul>
+    </div>
+
+    <div id="services" class="page">
+        <h2 class="section-heading">Our Specialized Services</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>General Dermatology</h3>
+                <ul><li>Acne & Pigmentation</li><li>Eczema & Psoriasis</li><li>Skin Allergy Treatment</li></ul>
+            </div>
+            <div class="card">
+                <h3>Cosmetic Dermatology</h3>
+                <ul><li>Laser Hair Removal</li><li>Botox & Fillers</li><li>PRP Therapy</li></ul>
+            </div>
+            <div class="card">
+                <h3>Surgical Procedures</h3>
+                <ul><li>Mole & Wart Removal</li><li>Skin Biopsy</li><li>Cyst Removal</li></ul>
+            </div>
+        </div>
+    </div>
+
+    <div id="gallery" class="page">
+        <h2 class="section-heading">Transformation Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=500&q=60" alt="Hospital">
+                <div class="gallery-tag">Interior</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=500&q=60" alt="Laser">
+                <div class="gallery-tag">Laser Tech</div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=500&q=60" alt="Skin Care">
+                <div class="gallery-tag">Before/After</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="appointment" class="page">
+        <h2 class="section-heading">Book Your Appointment</h2>
+        <form id="bookingForm">
+            <div class="form-group">
+                <input type="text" placeholder="Patient Name" required>
+                <input type="tel" placeholder="Phone Number" required>
+            </div>
+            <div class="form-group">
+                <input type="email" placeholder="Email Address">
+                <input type="number" placeholder="Age">
+            </div>
+            <div class="form-group">
+                <select>
+                    <option>Select Gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Other</option>
+                </select>
+                <select id="serviceSelect">
+                    <option>Select Service</option>
+                    <option>Laser Hair Removal</option>
+                    <option>Acne Treatment</option>
+                    <option>Cosmetic Surgery</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <input type="date">
+                <input type="time">
+            </div>
+            <textarea rows="4" placeholder="Your message or skin concerns..."></textarea>
+            <button type="submit" class="btn-submit">Submit Appointment Request</button>
+        </form>
+        <div id="successMsg" class="success-message">
+            Booking successful! We will call you to confirm.
+        </div>
+    </div>
+
+    <div id="contact" class="page">
+        <h2>Contact Us</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Location</h3>
+                <p>123 Skin Health Blvd, Medical District<br>New York, NY 10001</p>
+                <br>
+                <h3>Support</h3>
+                <p>Email: help@glowcare.com</p>
+                <p>WhatsApp: +1 234 567 890</p>
+            </div>
+            <div class="card">
+                <h3>Opening Hours</h3>
+                <p>Mon - Sat: 9:00 AM - 8:00 PM</p>
+                <p>Sun: Emergency Only</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 GlowCare Skin & Laser Hospital. All Rights Reserved.</p>
+        <div class="footer-tag">✦ Elegance • Trust • Results ✦</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

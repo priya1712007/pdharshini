@@ -1,0 +1,51 @@
+/**
+ * SPA Navigation Logic
+ * Switches between "pages" by toggling the 'active' class
+ */
+function showPage(pageId) {
+    // 1. Select all page elements
+    const pages = document.querySelectorAll('.page');
+    
+    // 2. Remove 'active' class from all of them
+    pages.forEach(page => {
+        page.classList.remove('active');
+    });
+    
+    // 3. Add 'active' class to the specific page clicked
+    const targetPage = document.getElementById(pageId);
+    if (targetPage) {
+        targetPage.classList.add('active');
+    }
+    
+    // 4. Smoothly scroll back to top of the new page
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}
+
+/**
+ * Appointment Form Handling
+ */
+document.addEventListener('DOMContentLoaded', () => {
+    const bookingForm = document.getElementById('bookingForm');
+    const successMsg = document.getElementById('successMsg');
+
+    if (bookingForm) {
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevent page refresh
+            
+            // Simple validation check (can be expanded)
+            const name = this.querySelector('input[type="text"]').value;
+            const phone = this.querySelector('input[type="tel"]').value;
+
+            if (name && phone) {
+                // Hide the form and show success message
+                this.style.display = 'none';
+                successMsg.style.display = 'block';
+                
+                console.log("Appointment Request Received for:", name);
+            }
+        });
+    }
+});
